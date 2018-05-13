@@ -41,3 +41,22 @@ The sound is analyzed using [C.A.V.A.](https://github.com/karlstav/cava/) which 
 
 **Display Modes**
 
+The Project has five modes three of which go to music and the other two are just standby modes. The first mode is an array of ones and zeros that go to the music. The idea behind this is to show how ones and zeros are the basis of all of electrical and computer engineering. 
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/Array.jpg)
+
+The second mode is an equalizer that shows the frequency analysis of both the left and right channel of the audio being played.
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/Equalizer.jpg)
+
+The third mode is one of the standby modes and it shows the ECE acronym and also mirrors the infinity well.
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/ProjectImage.jpg)
+
+The fourth mode is a piano that presses keys based on the frequencies of the song.
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/Piano.jpg)
+
+The fifth and final mode is just another standby mode that has ones and zeros floating across the screen for when no music is playing.
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/OneZero.jpg)
