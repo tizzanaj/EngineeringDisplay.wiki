@@ -5,3 +5,39 @@ The main idea behind this project is to show case the different things you can d
 **Design**
 
 The overall design of this project is an infinity well that encompasses a LED matrix in the center and has a sound bar on top. 
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/ProjectImage.PNG)
+
+The frame is made out of wood and houses all of the electrical components behind the LED Matrix. Then to create the infinity well illusion there is a one way mirror in the back and then a two way mirror in the front with a LED strip that runs between the two which is then reflected back and forth giving the illusion of a tunnel. The front of the frame is on hinges so that it is easy to open up the frame and work on the electronics.
+
+**Components**
+
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/Components.jpg)
+
+When building this project we used several different components to control the LED matrix and the LED strip.
+
+**Component List**
+* 4-- 64x32 RGB LED Matrix 4mm pitch
+* 1-- CHINLY AC 110V to DC5V 60A 300W
+* 1-- Raspberry PI 3 Model B
+* 1-- Adafruit RGB Matrix HAT + RTC for Raspberry Pi - Mini Kit
+* 1-- VIZIO SB2920-C6 29-Inch 2.0 Channel Sound Bar
+* 1-- 24 in. x 36 in. x 0.1875 Acrylic Two-way Mirror
+* 1-- 24 in. x 36 in. x .118 in. Acrylic Mirror
+* 1-- Two way mirror film 24inx36in
+* 1-- ALITOVE 5m WS2812B Individually Addressable LED Strip Light 16.4ft 300
+* 1-- HDMI to RCA adaptor
+* 1-- 6 plug power strip
+* 2-- raspberry pi power supply
+* 1-- Arduino Uno
+
+**Implementation**
+
+With all of these components they were assembled together with the Raspberry Pi and the matrix hat controlling the LED matrix and the Arduino controlling the LED strip. The power supply is used to power the LED matrix and the LED strip. The master controller is the Raspberry Pi and it communicates to the Arduino via USB serial communication. The entire project is controlled based on sound so the audio as the screen is changing to the sound is being played through the sound bar.
+
+**Sound Analysis**
+
+The sound is analyzed using [C.A.V.A.](https://github.com/karlstav/cava/) which is another github repository. Then based on the data taken from C.A.V.A. the LED matrix and the LED strip change accordingly.
+
+**Display Modes**
+
