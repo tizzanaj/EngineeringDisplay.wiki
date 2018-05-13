@@ -51,7 +51,7 @@ The second mode is an equalizer that shows the frequency analysis of both the le
 
 The third mode is one of the standby modes and it shows the ECE acronym and also mirrors the infinity well.
 
-![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/ProjectImage.jpg)
+![](https://github.com/tizzanaj/EngineeringDisplay/blob/master/ProjectImage.PNG)
 
 The fourth mode is a piano that presses keys based on the frequencies of the song.
 
